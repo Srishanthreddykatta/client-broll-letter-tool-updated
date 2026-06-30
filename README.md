@@ -43,7 +43,7 @@ Edit `.env` and replace placeholder values with your actual keys (`ANTHROPIC_API
 
 ### 4. Logo
 
-The repo includes `static/logo.svg` for branded brief headers. For higher-quality DOCX/PDF output, you can optionally place a `static/logo.png` locally (this file is gitignored so each machine can use its own asset).
+Place your ISTV logo at `static/logo.png` locally for branded brief headers (gitignored — each machine uses its own asset).
 
 ### 5. Run the Application
 
@@ -111,7 +111,7 @@ generated/              Per-client saved briefs (gitignored)
 generated_images/       Gemini reference stills (gitignored)
 static/
   style.css             Dark theme stylesheet
-  logo.svg              ISTV logo (committed)
+  logo.png              ISTV logo (add locally, gitignored)
 templates/
   index.html            Upload form
   batch.html            Bulk processing UI

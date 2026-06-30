@@ -46,5 +46,6 @@ desktop.ini
 # Cursor / agent artifacts
 agent-transcripts/
 
-# Large or transient media (regenerate locally)
+# Large or transient media (add logo.png locally; not committed)
 static/logo.png
+static/logo.svg
